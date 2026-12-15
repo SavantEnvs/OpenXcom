@@ -1,0 +1,11 @@
+project: savantenvs/OpenXcom
+target: soundcat
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/soundcat/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_soundcat
+    libfuzzer: true
+    timeout: 5

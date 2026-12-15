@@ -1,0 +1,11 @@
+project: savantenvs/OpenXcom
+target: unicode
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/unicode/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_unicode
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/OpenXcom
+target: surfaceset
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/surfaceset/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_surfaceset
+    libfuzzer: true
+    timeout: 5

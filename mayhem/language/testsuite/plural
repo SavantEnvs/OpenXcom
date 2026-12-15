@@ -1,0 +1,5 @@
+en-US:
+  STR_SOLDIER:
+    one: "{N} soldier"
+    other: "{N} soldiers"
+  STR_UFO: "UFO{NEWLINE}x{SMALLLINE}y"

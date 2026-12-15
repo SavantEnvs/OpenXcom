@@ -1,0 +1,11 @@
+project: savantenvs/OpenXcom
+target: terrain
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/terrain/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_terrain
+    libfuzzer: true
+    timeout: 5
